@@ -1,6 +1,6 @@
 # EV Charging Agent
 
-An AI agent that manages a simulated 20-slot EV charging station (GreenCharge Hub, Pune). Built with Google ADK and Gemini for a Kaggle competition.
+An AI agent that manages a simulated 20-slot EV charging station (GreenCharge Hub, Pune). Built with Google ADK and Gemini.
 
 The agent decides which tools to call: slot availability, grid load, dynamic pricing, charging schedule and session report. Slots, grid load and cars are simulated.
 
